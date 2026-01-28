@@ -1,0 +1,390 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto Slab", serif;
+  font-size: 16px;
+
+}
+body {
+    background-color: var(--dark-white);
+    scroll-behavior: smooth;
+}
+:root {
+  --orange-color:#FF9B51;
+  --dark-gray: #25343F;
+  --light-gray: #BFC9D1;
+  --dark-white: #EAEFEF;
+  --dark-red: #C3110C;
+
+}
+header {
+  background-image: url(../images/background-image.jpg);
+  background-size: cover;
+  height: 75vh;
+  display: flex;
+  flex-direction: column;
+  align-content: center;
+  text-align: center;
+}
+
+header img {
+  width: 100px;
+  margin: 30px;
+  height: 100px;
+}
+nav {
+  display: flex;
+  flex-direction: row;
+}
+nav ul {
+   text-align: right;
+   margin: 3rem;
+ 
+}
+nav ul span {
+  color: var(--dark-white);
+}
+nav ul li{
+  display: inline-block;
+}
+nav ul li a {
+  text-decoration: none;
+  color: var(--dark-white);
+  font-size: 1.3rem;
+}
+nav ul li a:hover {
+  text-decoration: none;
+  color: var(--orange-color)
+}
+.header-section{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+
+.header-text{
+ margin-top: 7%;
+
+}
+.header-text h1 {
+  font-size: 5rem;
+  color: var(--light-gray);
+  text-shadow: 1px 1px 1px var(--dark-gray);
+}
+.header-text p{
+  font-size: 3rem;
+  color: var(--orange-color);
+  text-shadow: 1px 1px 1px black;
+}
+
+.first-section {
+  height: 70vh;
+  text-align: center;
+  margin-top: 10%;
+  margin: auto;
+  align-content: center;
+}
+.first-section h1{
+  font-size: 2.5rem;
+  color: var(--orange-color);
+  
+
+}
+.first-section p {
+  font-size: 1.2rem;
+  margin-top: 5%;
+}
+.image-text-section {
+  display: flex;
+  text-align: center;
+  flex-wrap: wrap;
+  margin: auto;
+  margin-top: 5%;
+}
+.image-text-section :nth-child(1){
+  margin: auto;
+  width: 100%;
+  max-width: 400px;
+  max-height: 400px;
+  margin-right: 0;
+  border-radius: 3px;
+
+}
+.image-text-section :nth-child(2){
+  margin: auto;
+  margin-left: 5%;
+  text-align: justify;
+  font-size: 1rem;
+}
+.image-text-section p{
+  font-size: 1.2rem;
+ 
+}
+.second-section {
+  margin-bottom: 20%;
+  text-align: center;
+  margin: auto;
+  background-color: var(--light-gray);
+  margin-right: -5%;
+}
+.second-section h1 {
+  padding: 3rem;
+  margin-top: 10%;
+  text-align: center;
+  font-size: 2.5rem;
+  color: var(--orange-color);
+  
+ 
+}
+.second-section p {
+  text-align: center;
+  font-size: 1.5rem;
+  margin-bottom: 10%;
+ 
+}
+.second-section .card-section {
+  display: flex;
+  flex-wrap: wrap;
+  margin: auto;
+  width: 50%;
+  gap: 2rem;
+  text-align: center;  
+}
+.card-section .card {
+  max-width: 400px;
+  height: 400px;
+  text-align: left;
+  border-radius: 3px;
+  transition: .7s all;
+  cursor: pointer;
+  padding: 1rem;
+}
+.card-section .card:hover  {
+  box-shadow: 1px 1px 20px 1px gray;
+}
+.card-section .card img {
+  width: 100%;
+  border-radius: 3px;
+}
+.card-section .card h2 {
+  text-align: left;
+}
+.card-section .card p {
+  text-align: left;
+  font-size: 1.2rem;
+}
+.second-section button{
+  padding: 1rem 3rem;
+  background-color: var(--dark-gray);
+  color: var(--dark-white);
+  border-radius: 3px;
+  transition: .7s all;
+  cursor: pointer;
+  margin-top: 5%;
+  margin-bottom: 10%;
+  border-radius: 6px;
+
+}
+.second-section button:hover {
+  background-color: var(--orange-color);
+
+}
+.third-section {
+  width: 60%;
+  margin: auto;
+  text-align: center;
+  
+  
+}
+.third-section h1{
+  margin-top: 10%;
+  text-align: center;
+  font-size: 3rem;
+  color: var(--orange-color);
+}
+.third-section p {
+  font-size: 1.5rem;
+  text-align: center;
+  margin-bottom: 10%;
+}
+ .card-field {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+ }
+.third-section .card-item{
+  width: 30%;
+  text-align: center;
+}
+.third-section .card-item img {
+  max-width: 300px;
+  width: 100%;
+  height: 50%;
+  border-radius: 3px;
+}
+.third-section .card-item h3 {
+  font-size: 1.5rem;
+  text-align: center;
+  margin-top: 5%;
+}
+.third-section .card-item p {
+  font-size: 1rem;
+  
+}
+
+.subscription-field{
+  margin-top: 5rem;
+  height: 40vh;
+  background-color: var(--dark-gray);
+  text-align: center;
+  padding-top: 3rem;
+}
+.subscription-field h4 {
+  color: var(--light-gray);
+  font-size: 2rem;
+}
+.subscription-field p {
+  color: var(--light-gray);
+  font-size: 1.1rem;
+}
+.subscription-field button {
+    padding: 1rem 3rem;
+  background-color: var(--light-gray);
+  color: var(--dark-gray);
+  border-radius: 3px;
+  transition: .7s all;
+  cursor: pointer;
+  margin-top: 5%;
+  border-radius: 6px;
+}
+.subscription-field button:hover {
+  background-color: var(--orange-color);
+
+}
+.sauna-section {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 10% auto;
+  text-align: center;
+  width: 100%;
+  margin-left: 20%;
+  gap: 5rem;
+}
+
+.sauna-section img{
+  width: 100%;
+  max-width: 500px;
+  margin: auto;
+}
+.sauna-section p {
+  width: 500px;
+  text-align: justify;
+  
+}
+.images-section {
+  margin: auto;
+  text-align: center;
+  overflow: hidden;
+  width: 100%;
+}
+.images-section h3{
+  text-align: center;
+  font-size: 3rem;
+  color: var(--orange-color);
+  
+}
+.images-section p {
+  text-align: center;
+  margin: 3rem;
+
+}
+.images-section div img {
+  max-width: 400px;
+  height: 400px;
+  width: 100%;
+  text-align: center;
+  margin-left: 20%;
+  
+
+}
+/* .images-section div img:hover{
+  transform: scale(1.3);
+
+} */
+.images-divs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+  margin: auto;
+
+
+}
+.pricing-nights {
+  margin: auto;
+  text-align: left;
+  max-width: 700px;
+  width: 100%;
+  margin-top: 10%;
+  
+
+}
+.pricing-card{
+  display: flex;
+  justify-content: space-between;
+   border-bottom: 1px solid var(--light-gray);
+   margin-bottom: 5%;
+}
+.pricing-card .nights{
+  margin-bottom: 5%;
+ 
+}
+.pricing-nights a button {
+  text-align: center;
+  margin: auto;
+  padding: 1rem 3rem;
+  background-color: var(--orange-color);
+  border-radius: 6px;
+  transition: .7s all;
+  cursor: pointer;
+}
+.pricing-nights a button:hover {
+  background-color: var(--dark-gray);
+  color: var(--dark-white);
+
+}
+.address-infos {
+  margin: 10% auto;
+  display: flex;
+  flex-wrap: wrap;
+  margin: 10% auto;
+  text-align: center;
+  gap: 5rem;
+  margin-left: 20%;
+  
+}
+.informations{
+  margin: auto;
+  text-align: left;
+ 
+ 
+}
+.informations p {
+  margin-top: 8%;
+}
+
+.fa-square-facebook{
+  font-size: 30px;
+  cursor: pointer;
+}
+.fa-square-facebook:hover{
+  color: blue;
+}
+.fa-youtube{
+  font-size: 30px;
+  cursor: pointer;
+}
+.fa-youtube:hover {
+  color: var(--dark-red);
+}
